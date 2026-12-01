@@ -141,7 +141,7 @@ the link: `recall` returns each result's `ref`, and `catch_up` / `get_inbox` ret
   and name the revision number alongside it.
 
 Always build the link from the configured `KYTHE_URL`, not a hardcoded
-`kythene.com`, so it resolves on a self-managed host too - a relative `ref` such
+`kythene.com`, so it resolves on a self-hosted host too - a relative `ref` such
 as `/c/<id>` just needs that host prefixed.
 
 ## Reviewing others' work
