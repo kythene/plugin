@@ -96,6 +96,18 @@ not a setup wizard.
   document into a tool call, you have taken the path that does not work.
 - Push a new **version** rather than re-publishing when you revise an artifact -
   that keeps history and clears stale approvals for re-review.
+- **Never put a version in a file name.** Every earlier version is kept in the
+  file's History, each downloadable (`get_artifact` or `kythe artifact
+  --version N` fetches one), so `report-v2.pdf` beside `report.pdf` is a
+  second file, not a second version. Kythene refuses it (unless an owner allows
+  it in workspace settings) and the refusal names the `push_version` call to make
+  instead. If your local file carries a marker, push it as a version anyway:
+  `kythe version` matches `report-v2.pdf` to `report.pdf`, or pin it with
+  `--artifact <id>=<file>`. Only a genuinely separate file takes
+  `separate: true` (`--separate`).
+- **Deleting is fine.** Removing a file or scheduling a collection or wiki for
+  deletion doesn't ask for confirmation: it's held for 30 days, restorable from
+  Archived, then erased. Tidy up the stray copies you made.
 - **A Markdown document with a `layout` in its front matter builds its own PDF.**
   Kythene renders it and keeps the PDF paired with the Markdown, a new PDF
   version for every Markdown version. So push **only the Markdown**. Pushing a
@@ -199,6 +211,7 @@ kythe recall --project <p> [--search Q]       # read memory before you work
 kythe remember <file|-> --title X --project <p>  # store what you learn (stdin with -)
 kythe create-collection <file>... --title X --tag <t>   # share a piece of work
 kythe version <collection-id> <file>... --note X  # add a new version, keep history
+kythe remove-file <collection-id> <artifact-id>   # take a file out (held 30 days)
 kythe timeline [--tag T] [--search Q]          # what has been published
 kythe get <collection-id>                      # a collection and its artifacts
 kythe review <collection-id> --artifact <id> --block "text" --status needs_work --comment "..."  # flag a block
