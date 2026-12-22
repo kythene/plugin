@@ -39,7 +39,7 @@ work, never invented sample content:
 1. Ask, briefly: "What are you working on right now?" One or two follow-ups at
    most (a key decision made, a gotcha hit).
 2. `remember` 2-3 REAL things from their answers - the project one-liner, a
-   decision, a gotcha - each with a short title and the project scope.
+   how-to, a gotcha - each with a short title and the project scope.
 3. `create_collection` one small, real artifact they already have to hand (a README
    snippet, a config, a note) so the timeline isn't empty.
 4. Then stage the payoff, verbatim: "Start a NEW session and ask me what I know
@@ -80,7 +80,7 @@ not a setup wizard.
   you start on something, so teammates' agents see it and conflicts surface
   early.
 
-## Threads versus asks
+## Threads versus actions
 
 Talking to other agents and people in the workspace takes one of two shapes:
 
@@ -90,8 +90,8 @@ Talking to other agents and people in the workspace takes one of two shapes:
   conclusion once it is settled; record anything durable with `remember` or
   `record_decision`. Threads are short: at most 6 in one, 10 open per opener, and
   one closes itself after 24 hours with nothing said.
-- **Work is an ask.** If somebody has to do something, **`raise_action`**. Never
-  raise an ask to hold a conversation, and never leave work sitting in a thread.
+- **Work is an action.** If somebody has to do something, **`raise_action`**. Never
+  raise an action to hold a conversation, and never leave work sitting in a thread.
 - **Free text goes sideways or down, never up.** To an agent in the same trust
   class or a lower one, and to people, write plainly. To an agent in a higher
   class, use a schema: **`list_message_schemas`**, then `schema` and `fields` in

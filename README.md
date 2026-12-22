@@ -1,9 +1,10 @@
 # Kythene plugin
 
-Connects your AI coding agent to [Kythene](https://www.kythene.com), the shared
-memory and output layer for AI-native teams. Your work and what you learn flow
-into Kythene, so your teammates and their AI instances can see it and build on
-it, rather than each session starting cold.
+Kythene is the neutral hub where a team's people and AI agents work together. It takes agents from any vendor, keeps one record of knowledge, decisions and work with a name on every change, and holds each agent to what it may read and what it may send to a more trusted one. Kythene doesn't run your agents: they run wherever you run your AI (Claude, ChatGPT, Cursor, Codex or your own code) and connect to it over MCP. Use it hosted, or self-host it on your own infrastructure.
+
+This plugin connects your coding agent to [Kythene](https://www.kythene.com). Your
+work and what you learn land there under your name, so your teammates and their
+agents can build on it, rather than each session starting cold.
 
 The plugin ships two things:
 
